@@ -1,0 +1,12 @@
+{
+  "id": "jonathan.pomodoro.widget",
+  "name": "Pomodoro",
+  "version": "0.1.0",
+  "kind": "toolbar-widget",
+  "entry": "./index.js",
+  "style": "./styles.css",
+  "settings": [
+    { "key": "workMinutes", "type": "number", "label": "Work (min)", "min": 5, "max": 90, "default": 25 }
+  ],
+  "compat": { "seelen": ">=2.3.0" }
+}

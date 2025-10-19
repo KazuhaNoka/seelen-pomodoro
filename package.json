@@ -1,0 +1,14 @@
+﻿{
+  "name": "seelen-pomodoro",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --outfile=dist/index.js --format=esm",
+    "pack": "npm run build && if not exist dist mkdir dist && copy seelen.widget.json dist\\ && copy src\\styles.css dist\\ && copy src\\panel.html dist\\"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "@seelen-ui/lib": "^2.0.0"
+  }
+}
